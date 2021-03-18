@@ -4,6 +4,7 @@ Drag and Drog API
 - [Using the HTML5 Drag and Drop API](https://web.dev/drag-and-drop/)
 - [js-drag-and-drop-vanilla-js](https://www.digitalocean.com/community/tutorials/js-drag-and-drop-vanilla-js-es)
 - [How to use the Drag and Drop API](https://flaviocopes.com/drag-and-drop/)
+- [Read files in JavaScript](https://web.dev/read-files/#select-input)
 
 _The target is the drop zone (or set of drop zones) that accepts the data the user is trying to drop. Keep in mind that not all elements can be targets._
 _To help the user understand how to interact with your interface, use the dragenter, dragover and dragleave event handlers. _
