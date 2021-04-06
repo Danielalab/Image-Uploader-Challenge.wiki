@@ -6,3 +6,21 @@
 - [The Basics of HTTP Request Methods](https://lo-victoria.com/the-basics-of-http-request-methods)
 - [Middleware](https://en.wikipedia.org/wiki/Middleware)
 - [Basic Routing Express](https://expressjs.com/en/starter/basic-routing.html)
+
+## ¿What is a RESTFUL API?
+...
+
+## ¿What is Express?
+...
+
+## ¿What is a Server?
+...
+
+## ¿What is a Route?
+...
+
+## ¿What is a Middleware?
+...
+
+## ¿What are HTTP Request Methods?
+...
