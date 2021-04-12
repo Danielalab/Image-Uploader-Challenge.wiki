@@ -7,6 +7,9 @@
 - [Middleware](https://en.wikipedia.org/wiki/Middleware)
 - [Basic Routing Express](https://expressjs.com/en/starter/basic-routing.html)
 
+## ¿What is a API?
+It is a set of processes that allows the communication between programs.
+
 ## ¿What is a RESTFUL API?
 ...
 
@@ -23,4 +26,5 @@
 ...
 
 ## ¿What are HTTP Request Methods?
+They are methods which indicate what action desires to do with the server.
 ...
