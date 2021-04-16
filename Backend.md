@@ -14,17 +14,23 @@ It is a set of processes that allows the communication between programs.
 ...
 
 ## ¿What is Express?
-...
+It's a framework for Node.js, which is used to create web or mobile applications and Apis
 
 ## ¿What is a Server?
 ...
 
-## ¿What is a Route?
-...
+## ¿What is the Routing in Express?
+It is the way how the app responds to a client request to a particular endpoint.
 
-## ¿What is a Middleware?
-...
+> Each route can have **one or more handler functions**, which are executed when the route is matched.
+
+    app.METHOD(PATH, HANDLER)
+
+## ¿What is a endpoint?
+It's a specific HTTP request method (GET, POST, etc).
 
 ## ¿What are HTTP Request Methods?
 They are methods which indicate what action desires to do with the server.
+
+## ¿What is a Middleware?
 ...
